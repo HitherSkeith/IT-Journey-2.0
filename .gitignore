@@ -1,0 +1,22 @@
+# Ignore Obsidian workspace state
+.obsidian/workspace*
+
+# Obsidian cache
+.obsidian/cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# Backup files
+*.bak
+*~
+
+# Private files
+.env
+*.secret
