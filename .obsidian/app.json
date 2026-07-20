@@ -1,7 +1,9 @@
 {
-  "newFileLocation": "folder",
+  "newFileLocation": "current",
   "newFileFolderPath": "00-Command-Center",
   "alwaysUpdateLinks": true,
   "attachmentFolderPath": "Attachments",
-  "showLineNumber": true
+  "showLineNumber": true,
+  "focusNewTab": false,
+  "openBehavior": "file:00-Command-Center/Home.md"
 }
